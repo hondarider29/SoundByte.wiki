@@ -1,0 +1,1 @@
+![](https://github.com/hondarider29/SoundByte/blob/WikiData/sound_byte/soundByte_Component_and_Deployment_Diagram.png)
